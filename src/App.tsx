@@ -3782,7 +3782,7 @@ export function App() {
     if (matchCommand(raw, ['other projects', 'projects', 'other project'], 'easy')) {
       soundEngine.playPageTurn(settings);
       triggerElementParticles(undefined, ['#1b6488', '#137547', '#ffd166'], 50, 58);
-      window.open('https://luckycowmoo.github.io/simple-page/', '_blank');
+      window.open('https://luckycowmoo.github.io/', '_blank');
       resetTypingBuffer(false);
       return;
     }
@@ -3964,7 +3964,7 @@ export function App() {
       if (matchCommand(raw, ['other projects', 'projects', 'other project'], 'easy')) {
         soundEngine.playPageTurn(settings);
         triggerElementParticles(undefined, ['#1b6488', '#137547', '#ffd166'], 50, 58);
-        window.open('https://luckycowmoo.github.io/simple-page/', '_blank');
+        window.open('https://luckycowmoo.github.io/', '_blank');
         resetTypingBuffer(true);
         return;
       }
@@ -6766,7 +6766,7 @@ export function App() {
                             opt === 'editor'
                               ? () => setDevEditorOpen(true)
                               : opt === 'other projects'
-                              ? () => window.open('https://luckycowmoo.github.io/simple-page/', '_blank')
+                              ? () => window.open('https://luckycowmoo.github.io/', '_blank')
                               : undefined
                           }
                           className={`clean-menu-option ${
